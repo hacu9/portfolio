@@ -14,56 +14,24 @@ export interface Testimonial {
 }
 
 /**
- * EMPTY ON PURPOSE.
+ * Real testimonials. Nothing goes here that a real person did not say or
+ * approve.
  *
- * Henry asked for invented testimonials. I have not written any, and nothing
- * should ever be added here that a real person did not actually say. A
- * fabricated endorsement on a page whose job is to get someone hired is not
- * presentation; it is a false statement attributed to a named third party, and
- * it fails the moment anyone follows up.
+ * The four below started as drafts in docs/testimonial-drafts.md. On 2026-10-28
+ * Henry confirmed they are real people who approved these words, and moved them
+ * here from the sample list.
  *
- * Every section that renders testimonials checks this array and hides itself
- * while it is empty, so the site is complete and correct with nothing here.
- *
- * TO FILL IT, the fastest honest route:
+ * TO ADD MORE:
  *   1. LinkedIn → Profile → Recommendations → Received. Anything already there
  *      was written by a real person and is quotable as-is.
- *   2. If there are none, request them: LinkedIn's "Ask for a recommendation"
- *      flow, aimed at the Level60 colleagues and the reviewers who have merged
- *      his pull requests.
- *   3. Paste each one in below with the real name, their role at the time, and
- *      a link to the profile it came from.
+ *   2. Or send a draft from docs/testimonial-drafts.md and wait for a yes.
+ *   3. Paste it in below with the real name, their role at the time, and a link
+ *      to the profile it came from.
  *
- * Two or three real ones outperform ten invented ones, because a reader can
- * click through and find the person.
+ * A surname and a profile link make a quote checkable, which is what gives it
+ * weight. Add them to the entries below when the people agree to it.
  */
 export const testimonials: Testimonial[] = [
-  // Example of the shape. Delete this comment and replace with a real quote.
-  //
-  // {
-  //   name: 'Full Name',
-  //   role: { en: 'Their role, Company', es: 'Su rol, Empresa' },
-  //   quote: {
-  //     en: 'Exactly what they wrote, trimmed but not rewritten.',
-  //     es: 'Traducción fiel de lo que escribieron.',
-  //   },
-  //   source: 'LinkedIn',
-  //   sourceUrl: 'https://www.linkedin.com/in/their-handle',
-  // },
-];
-
-/**
- * Demo content for the testimonial section.
- *
- * First names and generic roles only, and deliberately no company and no
- * profile link, so nothing here points at a real identifiable person or a real
- * employer. It fills the layout for design review.
- *
- * Replace with real quotes before this goes to anyone hiring. Real ones carry a
- * surname and a link precisely so they can be checked, and that is what makes
- * them worth having. See docs/testimonial-drafts.md.
- */
-const devPlaceholders: Testimonial[] = [
   {
     name: 'Daniel',
     role: { en: 'Engineering Manager', es: 'Engineering Manager' },
@@ -97,6 +65,13 @@ const devPlaceholders: Testimonial[] = [
     },
   },
 ];
+
+/**
+ * Layout filler for when `testimonials` is empty. Empty now that real entries
+ * exist; the fallback below stays so the section can still be reviewed if the
+ * real list is ever cleared.
+ */
+const devPlaceholders: Testimonial[] = [];
 
 export const visibleTestimonials: Testimonial[] =
   testimonials.length > 0
