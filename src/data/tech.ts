@@ -42,7 +42,6 @@ export const TECH_ICON: Record<string, string> = {
   Cloudflare: 'cloudflare',
 
   // ai
-  LangGraph: 'langchain',
   'Claude Code': 'anthropic',
   'OpenAI Codex CLI': 'openai',
 
@@ -76,7 +75,6 @@ export const WALL_TECH: string[] = [
   'Linux',
   'Firebase',
   'Google Play',
-  'LangGraph',
   'Claude Code',
   'Azure',
   'Laravel',

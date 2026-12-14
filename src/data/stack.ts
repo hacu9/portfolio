@@ -50,7 +50,7 @@ export const stackGroups: StackGroup[] = [
     id: 'ai',
     label: { en: 'AI and agents', es: 'IA y agentes' },
     items: [
-      'LangGraph', 'Multi-agent orchestration', 'Vector databases',
+      'Multi-agent orchestration', 'Vector databases',
       'RAG', 'Voice agents', 'WhatsApp Cloud API', 'MCP',
       'Claude Code', 'OpenAI Codex CLI',
     ],

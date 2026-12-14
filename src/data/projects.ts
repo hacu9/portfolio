@@ -381,14 +381,14 @@ const rawProjects: Project[] = [
       en: [
         'Per-user agents holding a persistent model of the person they represent',
         'Autonomous agent-to-agent conversation, assessed for compatibility before any match surfaces',
-        'Multi-agent orchestration on LangGraph',
+        'Multi-agent orchestration',
         'Vector storage for agent memory, so an agent stays consistent across conversations',
         'Next.js App Router front end with Tailwind and shadcn/ui',
       ],
       es: [
         'Un agente por usuario que mantiene un modelo persistente de la persona que representa',
         'Conversación autónoma entre agentes, evaluada por compatibilidad antes de mostrar cualquier match',
-        'Orquestación multiagente con LangGraph',
+        'Orquestación multiagente',
         'Memoria de agente en base vectorial, para que el agente sea consistente entre conversaciones',
         'Front end en Next.js App Router con Tailwind y shadcn/ui',
       ],
@@ -420,7 +420,7 @@ const rawProjects: Project[] = [
       es: 'La capa de orquestación es el experimento, así que se construye antes que la superficie que la rodea.',
     },
     stack: [
-      'Next.js', 'TypeScript', 'LangGraph', 'PostgreSQL', 'Prisma',
+      'Next.js', 'TypeScript', 'PostgreSQL', 'Prisma',
       'Vector DB', 'Redis', 'Tailwind', 'shadcn/ui',
     ],
   },
